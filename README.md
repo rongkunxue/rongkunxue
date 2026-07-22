@@ -44,7 +44,7 @@ Qingbin Li, **Rongkun Xue**, Jie Wang, Ming Zhou, Zhi Li, Xiaofeng Ji, Yongqi Wa
 #### [HH-Codec: High Compression High-fidelity Discrete Neural Codec for Spoken Language Modeling](https://arxiv.org/abs/2507.18897)
 
 **Rongkun Xue**, Yazhe Niu, Shuai Hu, Zixin Yin, Yongqiang Yao, Jing Yang  
-*ICML 2025 Tokenization Workshop (TokShop)* · [Paper](https://arxiv.org/pdf/2507.18897) · [OpenReview](https://openreview.net/forum?id=m0LRW0RHra) · [Code](https://github.com/opendilab/HH-Codec)
+*ICML 2025 Tokenshop* · [Paper](https://arxiv.org/pdf/2507.18897) · [OpenReview](https://openreview.net/forum?id=m0LRW0RHra) · [Code](https://github.com/opendilab/HH-Codec)
 
 > Learns highly compressed discrete speech representations designed for efficient spoken language modeling.
 
